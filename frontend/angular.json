@@ -13,6 +13,9 @@
           "defaultConfiguration": "production"
         },
         "serve": {
+          "options": {
+  "port": 4500
+},
           "builder": "@angular/build:dev-server",
           "configurations": { "production": { "buildTarget": "portfolio:build:production" }, "development": { "buildTarget": "portfolio:build:development" } },
           "defaultConfiguration": "development"

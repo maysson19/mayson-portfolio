@@ -1,9 +1,10 @@
-{
+﻿{
     "name":  "Mayson Said Shaaban",
     "title":  "Full Stack Java Developer",
     "location":  "Cairo, Egypt",
-    "summary":  "I build enterprise software for telecom and billing systems with Java, Spring Boot, Angular and JSF. I work on backend services, API integration, JasperReports and unit testing, and I have also taught Java and Spring Boot to students.",
-    "labels":  {
+    
+"summary": "Full Stack Java Developer specializing in Java, Spring Boot, Angular and RESTful APIs. Experienced in building enterprise telecom and billing systems, secure web applications with JWT authentication, and interactive 3D experiences using Three.js and GSAP. Passionate about clean code, scalable solutions and continuous learning."
+, "labels":  {
                    "experience":  "Experience",
                    "skills":  "Skills",
                    "education":  "Education",
@@ -16,7 +17,7 @@
                    "sending":  "Sending...",
                    "ok":  "Message sent. Thank you!",
                    "error":  "Could not send the message. Check the fields and try again.",
-                   "switch":  "العربية"
+                   "switch":  "Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©"
                },
     "links":  [
                   {
@@ -89,69 +90,98 @@
                                       ]
                        }
                    ],
-    "skills":  [
-                   {
-                       "group":  "Java",
-                       "items":  [
-                                     "Core Java",
-                                     "OOP",
-                                     "Collections",
-                                     "Multithreading",
-                                     "Stream API",
-                                     "AOP",
-                                     "Caching"
-                                 ]
-                   },
-                   {
-                       "group":  "Frameworks",
-                       "items":  [
-                                     "Spring Boot",
-                                     "Spring MVC",
-                                     "Spring Security",
-                                     "Spring Data JPA",
-                                     "Spring Batch",
-                                     "Angular",
-                                     "JSF",
-                                     "REST APIs",
-                                     "Maven"
-                                 ]
-                   },
-                   {
-                       "group":  "Web",
-                       "items":  [
-                                     "HTML5",
-                                     "CSS3",
-                                     "JavaScript (ES6+)",
-                                     "TypeScript",
-                                     "Responsive UI",
-                                     "Figma to UI"
-                                 ]
-                   },
-                   {
-                       "group":  "Data and testing",
-                       "items":  [
-                                     "MySQL",
-                                     "PostgreSQL",
-                                     "ERD",
-                                     "JUnit",
-                                     "Mockito",
-                                     "JasperReports"
-                                 ]
-                   },
-                   {
-                       "group":  "Tools",
-                       "items":  [
-                                     "Git",
-                                     "GitLab",
-                                     "GitHub",
-                                     "IntelliJ IDEA",
-                                     "STS",
-                                     "VS Code",
-                                     "Postman",
-                                     "DBeaver"
-                                 ]
-                   }
-               ],
+    
+"skills": [
+  {
+    "group": "Programming",
+    "items": [
+      "Core Java",
+      "OOP",
+      "Collections",
+      "Multithreading",
+      "Stream API",
+      "JavaScript (ES6+)",
+      "TypeScript"
+    ]
+  },
+  {
+    "group": "Backend Development",
+    "items": [
+      "Spring Boot",
+      "Spring MVC",
+      "Spring Security",
+      "Spring Data JPA",
+      "Spring Batch",
+      "AOP",
+      "RESTful API Development",
+      "API Integration",
+      "JWT Authentication",
+      "Role-Based Access Control (RBAC)",
+      "Caching",
+      "Maven"
+    ]
+  },
+  {
+    "group": "Frontend Development",
+    "items": [
+      "Angular",
+      "HTML5",
+      "CSS3",
+      "SCSS",
+      "Responsive Web Design",
+      "Angular Routing",
+      "JSF",
+      "PrimeFaces",
+      "Figma to UI"
+    ]
+  },
+  {
+    "group": "3D & Interactive Web",
+    "items": [
+      "Three.js",
+      "GSAP",
+      "3D Web Development",
+      "Interactive UI Development",
+      "CSS Animations"
+    ]
+  },
+  {
+    "group": "Databases",
+    "items": [
+      "PostgreSQL",
+      "MySQL",
+      "Oracle SQL",
+      "ERD",
+      "SQL Queries"
+      
+    ]
+  },
+  {
+    "group": "Testing & Reporting",
+    "items": [
+      "JUnit",
+      "Mockito",
+      "Unit Testing",
+      "API Testing",
+      "Postman",
+      "JasperReports"
+    ]
+  },
+  {
+    "group": "Tools & Deployment",
+    "items": [
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Render",
+      "IntelliJ IDEA",
+      "STS",
+      "VS Code",
+      "DBeaver"
+    ]
+  }
+],
+
     "education":  [
                       {
                           "title":  "Bachelor\u0027s degree, Computers and Management Information Systems",
@@ -190,6 +220,29 @@
                          "image":  "projects/library.png",
                          "github":  "https://github.com/maysson19/Library-System",
                          "demo":  "https://library-system-keqc.onrender.com"
-                     }
+                     },
+
+{
+  "name": "ORBITA â€“ Interactive Space Experience",
+  "description": "An immersive interactive space experience where users can explore planets and navigate through a 3D universe.",
+  "image": "projects/photo2.png",
+  "highlights": [
+    "Explore 8 interactive planets",
+    "Interactive rocket navigation",
+    "Immersive 3D space environment",
+    "Smooth animations and transitions"
+  ],
+  "tech": [
+    "Angular",
+    "Three.js",
+    "GSAP",
+    "TypeScript",
+    "SCSS"
+  ],
+  "github": "https://github.com/maysson19/AETHER",
+  "demo": "https://aether-9rzm.onrender.com/"
+}
+
                  ]
+
 }

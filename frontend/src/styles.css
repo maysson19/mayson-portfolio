@@ -125,8 +125,14 @@ main h3.rv { margin-top:2rem; }
 .dots { display:flex; gap:.35rem; padding:.55rem .8rem; background:#13324f; }
 .dots i { width:.6rem; height:.6rem; border-radius:50%; background:var(--rose); }
 .dots i:nth-child(2) { background:var(--gold); } .dots i:nth-child(3) { background:var(--teal); }
-.shot img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; transition:transform .6s var(--ease); }
-.proj:hover .shot img { transform:scale(1.04); }
+.shot img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  object-position: center;
+  transition: transform .6s var(--ease);
+}.proj:hover .shot img { transform:scale(1.04); }
 .ph { aspect-ratio:16/10; display:grid; place-items:center; font-size:1.6rem; font-weight:700; color:#fff; background:linear-gradient(135deg,var(--teal),var(--sky)); }
 .info h3 { font-size:1.5rem; margin:0 0 .4rem; }
 .desc { margin:0 0 .8rem; color:var(--soft); }
